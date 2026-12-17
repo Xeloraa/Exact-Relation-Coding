@@ -15,7 +15,9 @@ Research repository for a single question:
   <img alt="A toy GF(2) example: transmit two independent columns and a relation, account for overhead, and reconstruct the dependent XOR column exactly." src="docs/figures/relation-light.svg" width="760">
 </picture>
 
-<sub>Illustrative planted relation, not an empirical result. <a href="docs/figures/draw_relation.cjs">Figure source</a>.</sub>
+<sub>Illustrative planted relation, not an empirical result · Full-size: <a href="docs/figures/relation-light.svg">light</a> / <a href="docs/figures/relation-dark.svg">dark</a> · <a href="docs/figures/draw_relation.cjs">source</a></sub>
+
+In the example, binary columns a and b determine c = a XOR b. The encoder transmits a and b, the relation and all required overhead; the decoder reconstructs c exactly. This alone does not imply a net compression gain.
 
 [Manuscript](paper/exact-relation-coding.pdf) · [Protocol](docs/protocol.md) · [Results](docs/results.md) · [Accounting metric](docs/metric.md)
 
