@@ -10,6 +10,15 @@ Research repository for a single question:
 
 **Deductive Coding** means: discover exact relations that the data satisfies, transmit a fully counted description of those relations plus the independent information, and reconstruct determined symbols. A determined symbol is *not* free unless the decoder can derive it from information already transmitted.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/figures/relation-dark.svg">
+  <img alt="A toy GF(2) example: transmit two independent columns and a relation, account for overhead, and reconstruct the dependent XOR column exactly." src="docs/figures/relation-light.svg" width="760">
+</picture>
+
+<sub>Illustrative planted relation, not an empirical result. <a href="docs/figures/draw_relation.cjs">Figure source</a>.</sub>
+
+[Manuscript](paper/exact-relation-coding.pdf) · [Protocol](docs/protocol.md) · [Results](docs/results.md) · [Accounting metric](docs/metric.md)
+
 This is a research instrument, not a product. Positive results are not the goal. The goal is a result that survives hostile accounting.
 
 **Frozen research artifact:** git tag [`v1.1-final`](https://github.com/Xeloraa/Exact-Relation-Coding/releases/tag/v1.1-final)
